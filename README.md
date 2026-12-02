@@ -15,7 +15,7 @@
 
 > *"Architecting mission-critical, ultra-low latency mobile experiences, server-driven UI engines, and resilient systems with calm engineering discipline and Dieter Rams' 'Less, but better' philosophy."*
 >
-> *«التميز الهندسي الحقيقي ينبع من صفاء الذهن وراحة البال؛ لا حاجة للحلول المتسرعة والترقيعية. كل فكرة تلتمع في الذهن تستحق أن تُبنى بروقان وهدوء وعمق معماري متقن لتكتمل على أصولها وتخدم أكثر من 100 ألف مستخدم باستقرار تام.»*
+> *«التميز الهندسي الحقيقي ينبع من صفاء الذهن وراحة البال؛ لا حاجة للحلول المتسرعة والترقيعية. كل فكرة تلتمع في الذهن تستحق أن تُبنى بروقان وهدوء وعمق معماري متقن لتكتمل على أصولها وتصل لأكثر من 100 ألف تحميل باستقرار تام.»*
 
 </div>
 
@@ -25,7 +25,7 @@
 
 I am **Sharafaldain (@Brosfeer)**, Principal Mobile & Systems Software Architect and founder of **SayaSky Studio**.
 
-I architect and deliver high-performance mobile applications, backend platforms, and autonomous systems, pairing **Clean Architecture** with resilient state design and real-time product telemetry. Across Google Play and the iOS App Store, my production work has scaled past **100,000+ downloads** with a proven **90% crash rate reduction**.
+I architect and deliver high-performance mobile applications, backend platforms, and autonomous systems, pairing **Clean Architecture** with **Server-Driven UI**, modern identity security, and real-time product telemetry. Across Google Play and the iOS App Store, my production work has scaled past **100,000+ downloads** with a proven **90% crash rate reduction**.
 
 **Core Engineering Capabilities & Methodologies:**
 - **Calm, First-Principles Engineering (Peace Over Haste)**: Rejecting hurried hacks and reactive patches. Every system is approached with calm focus, deep architectural analysis, and deliberate craftsmanship—delivering scalable, right-first-time execution without technical debt.
@@ -33,9 +33,9 @@ I architect and deliver high-performance mobile applications, backend platforms,
 - **Next-Gen Identity & Application Security**: Hardening client applications with passwordless biometric Passkeys (FIDO2 / WebAuthn), native Apple & Google Sign-In, disciplined session lifecycles, and least-privilege permissions for smooth store compliance.
 - **State Isolation & Offline-First Resilience**: Decoupling server-state caching (TanStack Query) from reactive client stores (Zustand, Provider) and atomic local persistence for seamless continuity during network disruption.
 - **Growth Telemetry & Deep Linking**: Integrating attribution engines (AppsFlyer / OneLink), behavioral analytics, targeted push notifications (FCM), and Remote Config feature flags for data-informed retention.
-- **60fps Fluid Performance**: Sustaining silky 60fps interactions across large, media-rich feeds through view recycling (Shopify FlashList), GPU overdraw elimination, and proactive memory profiling.
+- **60fps Fluid Performance**: Sustaining silky 60fps interactions across large, media-rich feeds through list virtualization, GPU overdraw elimination, and proactive memory profiling.
 - **Full-Stack Systems & Edge Automation**: Engineering type-safe REST APIs, relational data layers, lightweight system telemetry daemons, and privacy-preserving on-device intelligence.
-- **Automated Cloud Delivery & Visual QA**: Orchestrating end-to-end build, automated verification, and release pipelines via Expo EAS, Fastlane, and containerized CI/CD infrastructure.
+- **Automated Cloud Delivery & Visual QA**: Orchestrating end-to-end build, automated verification, and release pipelines via Expo EAS, Fastlane, and automated cloud CI/CD infrastructure.
 
 ---
 
@@ -43,17 +43,17 @@ I architect and deliver high-performance mobile applications, backend platforms,
 
 أنا **شرف الدين (@Brosfeer)**، مهندس ومعماري برمجيات الجوال والنظم (Principal Mobile & Systems Software Architect) ومؤسس استوديو **SayaSky Studio**.
 
-أقود تصميم وهندسة تطبيقات الجوال، والأنظمة الخلفية، والمنصات الرقمية عالية الأداء، بالاعتماد على المعمارية النظيفة (Clean Architecture)، وواجهات المستخدم الموجهة خادمياً (Server-Driven UI)، وتقنيات الأمان المتقدمة. امتد أثري الإنتاجي عبر Google Play و App Store ليحقق أكثر من **100,000 تحميل** مع خفض معدل الأعطال بنسبة **90%**.
+أقود تصميم وهندسة تطبيقات الجوال، والأنظمة الخلفية، والأنظمة المؤتمتة عالية الأداء، بالاعتماد على المعمارية النظيفة (Clean Architecture)، وواجهات المستخدم الموجهة خادمياً (Server-Driven UI)، وأمان الهوية المتقدم، وقياسات أداء المنتج اللحظية. امتد أثري الإنتاجي عبر Google Play و App Store ليحقق أكثر من **100,000 تحميل** مع خفض معدل الأعطال بنسبة **90%**.
 
 **المنهجية الهندسية، الأمان، وإدارة النظم الإنتاجية:**
 - **الهدوء المعماري والصفاء الذهني (Peace Over Haste)**: الإيمان الراسخ بأن التميز الهندسي لا ينشأ من التسرع أو الحلول الترقيعية؛ بل من الصفاء الذهني والتفكير التحليلي العميق لبناء أنظمة متقنة ومستدامة من المرة الأولى دون ديون تقنية.
 - **واجهات المستخدم الموجهة بالخادم (Server-Driven UI - SDUI)**: تصميم محركات مكونات ديناميكية تُمكّن فرق المنتج والنمو من تحديث الواجهات وإطلاق الحملات الترويجية لحظياً دون انتظار مراجعات المتاجر التقليدية.
-- **أمان الهوية والمصادقة البيومترية (Passkeys & Security)**: تطبيق مفاتيح المرور البيومترية الحديثة (Passkeys / FIDO2 / WebAuthn)، وتسجيل الدخول الموثوق عبر Apple و Google، والالتزام بمبدأ الحد الأدنى من الصلاحيات لضمان سرعة اعتماد المتاجر الرسمية.
+- **أمان الهوية والمصادقة البيومترية (Passkeys & Security)**: تطبيق مفاتيح المرور البيومترية الحديثة (Passkeys / FIDO2 / WebAuthn)، وتسجيل الدخول الموثوق عبر Apple و Google، وإدارة دورة حياة الجلسات بانضباط، والالتزام بمبدأ الحد الأدنى من الصلاحيات لضمان سرعة اعتماد المتاجر الرسمية.
 - **عزل الحالة واستمرارية العمل بلا إنترنت (Offline-First & State)**: فصل طبقات كاش الخادم (TanStack Query) عن حالة الواجهة (Zustand, Provider) مع تخزين محلي ذري لضمان استجابة لحظية واستمرارية تامة عند انقطاع الشبكة.
 - **قياس النمو والروابط العميقة (Attribution & Telemetry)**: دمج منصات قياس الحملات (AppsFlyer) مع الروابط العميقة (Deep Linking)، والتحليلات السلوكية، والإشعارات الموجهة، والتكوين عن بُعد (Remote Config).
-- **الأداء الفائق وسلاسة العرض (60fps Fluid Performance)**: تحقيق سلاسة عرض بمعدل 60 إطاراً في الثانية عبر القوائم الكبيرة والغنية بالوسائط من خلال تدوير العناصر (Shopify FlashList)، وتقليل طبقات الرسم، وضبط استهلاك الذاكرة.
-- **الأنظمة الخلفية والأتمتة الطرفية (Full-Stack & Systems)**: بناء واجهات برمجة تطبيقات (REST APIs) آمنة الأنواع، وقواعد بيانات مترابطة، وخدمات مراقبة خفيفة، وحلول ذكاء اصطناعي محلية تحفظ خصوصية البيانات.
-- **أتمتة البناء والتحقق السحابي (Automated CI/CD & QA)**: إدارة دورة حياة الإصدارات عبر خطوط نشر وفحص مرئي مؤتمتة بالكامل باستخدام Expo EAS و Fastlane وبيئات الاختبار السحابية.
+- **الأداء الفائق وسلاسة العرض (60fps Fluid Performance)**: تحقيق سلاسة عرض بمعدل 60 إطاراً في الثانية عبر القوائم الكبيرة والغنية بالوسائط من خلال تدوير عناصر القوائم، وتقليل طبقات الرسم، وضبط استهلاك الذاكرة.
+- **الأنظمة الخلفية والأتمتة الطرفية (Full-Stack & Systems)**: بناء واجهات برمجة تطبيقات (REST APIs) آمنة الأنواع، وقواعد بيانات علائقية، وخدمات مراقبة خفيفة، وحلول ذكاء اصطناعي محلية تحفظ خصوصية البيانات.
+- **أتمتة البناء والتحقق السحابي (Automated CI/CD & QA)**: إدارة دورة حياة الإصدارات عبر خطوط نشر وفحص مرئي مؤتمتة بالكامل باستخدام Expo EAS و Fastlane وبنى التكامل والنشر السحابية المؤتمتة (CI/CD).
 
 ---
 
@@ -74,7 +74,7 @@ I architect and deliver high-performance mobile applications, backend platforms,
 
 ### 1. [راخص (Rakhys)](https://apps.apple.com/sa/app/rakhys-ksa-electronics-deals/id6587583728)
 - **Domain**: Mobile Price Intelligence & E-Commerce Platform ([App Store](https://apps.apple.com/sa/app/rakhys-ksa-electronics-deals/id6587583728) • [Google Play](https://play.google.com/store/apps/details?id=com.nexumind.arkhass))
-- **Scale & Impact**: Scaled from 5K to **100,000+ downloads** across iOS and Android; reduced crash rates by **90%** and delivered smooth **60fps** browsing with real-time promotional agility.
+- **Scale & Impact**: Scaled from 5K to **100,000+ downloads** across iOS and Android; reduced crash rates by **90%** and delivered high-frame-rate, responsive browsing with real-time promotional agility.
 
 ### 2. [Kiddy Zone Town (كيدي زون)](https://play.google.com/store/apps/details?id=com.sayasky.kiddyzonetown&hl=ar)
 - **Domain**: Flagship 5-Language Educational Game Platform — *SayaSky Studio* ([Google Play](https://play.google.com/store/apps/details?id=com.sayasky.kiddyzonetown&hl=ar))
@@ -128,11 +128,10 @@ I architect and deliver high-performance mobile applications, backend platforms,
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-### Backend, Web & Data Systems
+### Backend & Data Systems
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python%203-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### State, Data & Architecture
