@@ -5,18 +5,17 @@
 
 [![Google Play Developer](https://img.shields.io/badge/Google%20Play-SayaSky%20Studio-34A853?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.sayasky.kiddyzonetown&hl=ar)
 [![Production Scale](https://img.shields.io/badge/Production%20Scale-100K%2B%20Downloads-FF4081?logo=googleplay&logoColor=white)](#flagship-production-systems)
-[![Production Repos](https://img.shields.io/badge/Production%20Ecosystem-40%2B%20Repositories-007ACC?logo=github&logoColor=white)](#flagship-production-systems)
-[![Architecture](https://img.shields.io/badge/Engineering-SDUI%20%7C%20Passkeys%20%7C%20Zero--Crash-purple?logo=databricks&logoColor=white)](#engineering-pillars)
-[![Platform](https://img.shields.io/badge/Platforms-React%20Native%20%7C%20Flutter%20%7C%20Linux-FF6F00?logo=android&logoColor=white)](#tech-arsenal--production-stack)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Production Ecosystem](https://img.shields.io/badge/Production%20Ecosystem-40%2B%20Repositories-007ACC?logo=github&logoColor=white)](#flagship-production-systems)
+[![Architecture](https://img.shields.io/badge/Engineering-Clean%20Architecture%20%7C%20SDUI%20%7C%20Zero--Crash-purple?logo=databricks&logoColor=white)](#engineering-pillars)
+[![Platforms](https://img.shields.io/badge/Platforms-Mobile%20%7C%20Backend%20%7C%20Linux-FF6F00?logo=android&logoColor=white)](#tech-arsenal--production-stack)
 
 **English** | [العربية](#نبذة-تعريفية-وتنفيذية)
 
 ---
 
-> *"Architecting mission-critical, ultra-low latency mobile experiences, server-driven UI engines, and autonomous systems with calm engineering discipline and Dieter Rams' 'Less, but better' philosophy."*
+> *"Architecting mission-critical, ultra-low latency mobile experiences, server-driven UI engines, and resilient systems with calm engineering discipline and Dieter Rams' 'Less, but better' philosophy."*
 >
-> *«التميز الهندسي الحقيقي ينبع من صفاء الذهن وراحة البال؛ لا حاجة للحلول المتسرعة والترقيعية. كل فكرة تلتمع في الذهن تستحق أن تُبنى بروقان وهدوء وعمق معماري متقن لتكتمل على أصولها وتخدم مئات الآلاف باستقرار تام.»*
+> *«التميز الهندسي الحقيقي ينبع من صفاء الذهن وراحة البال؛ لا حاجة للحلول المتسرعة والترقيعية. كل فكرة تلتمع في الذهن تستحق أن تُبنى بروقان وهدوء وعمق معماري متقن لتكتمل على أصولها وتصل لأكثر من 100 ألف تحميل باستقرار تام.»*
 
 </div>
 
@@ -26,78 +25,76 @@
 
 I am **Sharafaldain (@Brosfeer)**, Principal Mobile & Systems Software Architect and founder of **SayaSky Studio**.
 
-I engineer high-performance, commercially agile mobile applications and digital platforms, pairing **Clean Architecture** with real-time business telemetry and rock-solid stability. My production ecosystem spans **React Native / Expo** and **Flutter**, scaled across Google Play and the iOS App Store to **100,000+ active users** with a proven **90% crash rate reduction**.
+I architect and deliver high-performance mobile applications, backend platforms, and autonomous systems, pairing **Clean Architecture** with **Server-Driven UI**, modern identity security, and real-time product telemetry. Across Google Play and the iOS App Store, my production work has scaled past **100,000+ downloads** with a proven **90% crash rate reduction**.
 
-**High-Level Engineering Pillars & Production Capabilities:**
-- **Calm, First-Principles Engineering (Peace Over Haste)**: Rejecting hurried hacks and reactive patches. When an idea strikes, it is approached with deep focus, first-principles analysis, and deliberate craftsmanship—ensuring scalable, right-first-time delivery without cognitive burnout or technical debt.
-- **Server-Driven UI (SDUI) Architecture**: Designing dynamic, schema-driven component engines allowing product and growth teams to launch real-time deal layouts and promotional experiences without store release bottlenecks.
-- **Next-Gen Identity & Security**: Hardening client security via passwordless biometric Passkeys (FIDO2 / WebAuthn), modern session lifecycle management, native Apple & Google Social Sign-In, and strict platform permission controls.
-- **State & Offline-First Resilience**: Decoupled state layers pairing modern server-state caching (TanStack Query) with lightweight client stores (Zustand, Provider) and atomic local persistence for flawless continuity during network disruption.
-- **Growth Telemetry & Attribution**: Integrating Mobile Measurement Partner (MMP) attribution engines (AppsFlyer / OneLink) alongside Firebase Analytics, targeted push triggers (FCM & local), and Remote Config dynamic flags.
-- **Performance & 60fps Optimization**: Achieving 60fps fluid UI interactions across massive multi-store product catalogs through view recycling (Shopify FlashList), GPU overdraw elimination, and memory profiling.
-- **Automated Cloud Delivery**: End-to-end multi-platform build and release automation via Expo EAS (Build & Submit) and native Fastlane pipelines with zero-downtime execution.
+**Core Engineering Capabilities & Methodologies:**
+- **Calm, First-Principles Engineering (Peace Over Haste)**: Rejecting hurried hacks and reactive patches. Every system is approached with calm focus, deep architectural analysis, and deliberate craftsmanship—delivering scalable, right-first-time execution without technical debt.
+- **Server-Driven UI (SDUI) Architecture**: Designing dynamic, schema-driven component engines that empower product and growth teams to ship layout updates and promotional campaigns instantly without binary store release bottlenecks.
+- **Next-Gen Identity & Application Security**: Hardening client applications with passwordless biometric Passkeys (FIDO2 / WebAuthn), native Apple & Google Sign-In, disciplined session lifecycles, and least-privilege permissions for smooth store compliance.
+- **State Isolation & Offline-First Resilience**: Decoupling server-state caching (TanStack Query) from reactive client stores (Zustand, Provider) and atomic local persistence for seamless continuity during network disruption.
+- **Growth Telemetry & Deep Linking**: Integrating attribution engines (AppsFlyer / OneLink), behavioral analytics, targeted push notifications (FCM), and Remote Config feature flags for data-informed retention.
+- **60fps Fluid Performance**: Sustaining silky 60fps interactions across large, media-rich feeds through list virtualization, GPU overdraw elimination, and proactive memory profiling.
+- **Full-Stack Systems & Edge Automation**: Engineering type-safe REST APIs, relational data layers, lightweight system telemetry daemons, and privacy-preserving on-device intelligence.
+- **Automated Cloud Delivery & Visual QA**: Orchestrating end-to-end build, automated verification, and release pipelines via Expo EAS, Fastlane, and automated cloud CI/CD infrastructure.
 
 ---
 
 ## نبذة تعريفية وتنفيذية
 
-أنا **شرف الدين (@Brosfeer)**، مهندس ومعماري البرمجيات والنظم (Principal Software & Systems Architect) ومؤسس استوديو **SayaSky Studio**.
+أنا **شرف الدين (@Brosfeer)**، مهندس ومعماري برمجيات الجوال والنظم (Principal Mobile & Systems Software Architect) ومؤسس استوديو **SayaSky Studio**.
 
-أقود تطوير وهندسة تطبيقات الجوال والأنظمة الرقمية عالية الأداء والنمو، بالاعتماد على المعمارية النظيفة (Clean Architecture)، واجهات المستخدم الموجهة خادمياً (Server-Driven UI)، وتقنيات الأمان المتقدمة. تمتد خبرتي العملية عبر قيادة وتطوير تطبيقات **React Native / Expo** و **Flutter** وخدمتها لأكثر من **100,000 مستخدم** عبر Google Play و App Store مع خفض معدل الأعطال بنسبة **90%**.
+أقود تصميم وهندسة تطبيقات الجوال، والأنظمة الخلفية، والأنظمة المؤتمتة عالية الأداء، بالاعتماد على المعمارية النظيفة (Clean Architecture)، وواجهات المستخدم الموجهة خادمياً (Server-Driven UI)، وأمان الهوية المتقدم، وقياسات أداء المنتج اللحظية. امتد أثري الإنتاجي عبر Google Play و App Store ليحقق أكثر من **100,000 تحميل** مع خفض معدل الأعطال بنسبة **90%**.
 
 **المنهجية الهندسية، الأمان، وإدارة النظم الإنتاجية:**
-- **الهدوء المعماري والصفاء الذهني (Peace Over Haste)**: الإيمان الراسخ بأن أفضل الحلول لا تأتي بالتسرع أو الترقيع المؤقت؛ بل بالروقان وصفاء الذهن. كل فكرة تلتمع في الذهن تُعطى مساحتها الكافية من التفكير المعماري المتأني والتنفيذ المتقن والمستدام لتكتمل بأعلى معايير الجودة دون استعجال.
-- **واجهات المستخدم الموجهة بالخادم (Server-Driven UI - SDUI)**: بناء محركات مكونات ديناميكية تسمح بإطلاق العروض الترويجية والصفحات التسويقية لحظياً وتعديل الواجهات دون انتظار مراجعات المتاجر التقليدية.
-- **أمان الهوية والمصادقة البيومترية (Passkeys & Identity)**: تطبيق تقنيات مفاتيح المرور البيومترية الحديثة (Passkeys / WebAuthn) والمصادقة الموثوقة عبر Apple و Google، مع تقييد صارم للصلاحيات وتسريع قبول المتاجر.
-- **استمرارية الخدمة والعمل بلا إنترنت (Offline-First & State)**: عزل طبقات إدارة الحالة بفصل كاش السيرفر (TanStack Query) عن حالات الواجهة (Zustand, Provider)، مع تخزين محلي ذكي لضمان استجابة لحظية وسلسة حتى في ظروف انقطاع الشبكة.
-- **تتبع الحملات والروابط الذكية (Attribution & Growth Telemetry)**: ربط منصات القياس المتقدمة (AppsFlyer) بنظم الروابط العميقة (Deep Linking) والإشعارات الموجهة وخاصية التكوين عن بُعد (Firebase Remote Config).
-- **الأداء الفائق وسلاسة العرض (60fps Fluid Performance)**: تحسين كفاءة استهلاك الذاكرة وتدوير عناصر القوائم الضخمة (Shopify FlashList) لتحقيق تجربة تصفح سلسة ومستقرة تماماً.
-- **أتمتة البناء والنشر السحابي (Automated CI/CD Delivery)**: إدارة دورة حياة التطبيقات عبر خطوط نشر مؤتمتة متكاملة باستخدام Expo EAS و Fastlane للنشر الآمن والمستمر.
+- **الهدوء المعماري والصفاء الذهني (Peace Over Haste)**: الإيمان الراسخ بأن التميز الهندسي لا ينشأ من التسرع أو الحلول الترقيعية؛ بل من الصفاء الذهني والتفكير التحليلي العميق لبناء أنظمة متقنة ومستدامة من المرة الأولى دون ديون تقنية.
+- **واجهات المستخدم الموجهة بالخادم (Server-Driven UI - SDUI)**: تصميم محركات مكونات ديناميكية تُمكّن فرق المنتج والنمو من تحديث الواجهات وإطلاق الحملات الترويجية لحظياً دون انتظار مراجعات المتاجر التقليدية.
+- **أمان الهوية والمصادقة البيومترية (Passkeys & Security)**: تطبيق مفاتيح المرور البيومترية الحديثة (Passkeys / FIDO2 / WebAuthn)، وتسجيل الدخول الموثوق عبر Apple و Google، وإدارة دورة حياة الجلسات بانضباط، والالتزام بمبدأ الحد الأدنى من الصلاحيات لضمان سرعة اعتماد المتاجر الرسمية.
+- **عزل الحالة واستمرارية العمل بلا إنترنت (Offline-First & State)**: فصل طبقات كاش الخادم (TanStack Query) عن حالة الواجهة (Zustand, Provider) مع تخزين محلي ذري لضمان استجابة لحظية واستمرارية تامة عند انقطاع الشبكة.
+- **قياس النمو والروابط العميقة (Attribution & Telemetry)**: دمج منصات قياس الحملات (AppsFlyer) مع الروابط العميقة (Deep Linking)، والتحليلات السلوكية، والإشعارات الموجهة، والتكوين عن بُعد (Remote Config).
+- **الأداء الفائق وسلاسة العرض (60fps Fluid Performance)**: تحقيق سلاسة عرض بمعدل 60 إطاراً في الثانية عبر القوائم الكبيرة والغنية بالوسائط من خلال تدوير عناصر القوائم، وتقليل طبقات الرسم، وضبط استهلاك الذاكرة.
+- **الأنظمة الخلفية والأتمتة الطرفية (Full-Stack & Systems)**: بناء واجهات برمجة تطبيقات (REST APIs) آمنة الأنواع، وقواعد بيانات علائقية، وخدمات مراقبة خفيفة، وحلول ذكاء اصطناعي محلية تحفظ خصوصية البيانات.
+- **أتمتة البناء والتحقق السحابي (Automated CI/CD & QA)**: إدارة دورة حياة الإصدارات عبر خطوط نشر وفحص مرئي مؤتمتة بالكامل باستخدام Expo EAS و Fastlane وبنى التكامل والنشر السحابية المؤتمتة (CI/CD).
 
 ---
 
 ## Engineering Pillars
 
-1. **Zero-Crash Reliability & Defensive Core**: Strict offline-first caching, atomic SQLite transactions, and resilient exception barriers yielding >99.98% session stability and 90% crash reduction.
-2. **Deterministic High Performance**: 60 FPS hardware-accelerated rendering, memory recycling for massive catalogs, sub-15ms parsing, and zero layout jank.
-3. **Server-Driven Agility (SDUI)**: Decoupling visual presentation from binary store updates through dynamic, schema-driven component hydration.
-4. **World-Class Human-Centric UI/UX**: Adherence to ergonomic touch targets, WCAG accessibility, true RTL typography, and clean, borderless, low-fatigue surfaces.
-5. **Autonomous Delivery Infrastructure**: Continuous integration gates, cloud release builders (EAS & Fastlane), and automated visual QA testing.
-6. **Mindful Architecture & Peaceful Craftsmanship**: Rejecting hasty temporary fixes. When an idea strikes, it is developed with deliberate calm, deep focus, and rigorous engineering so it stands resilient for years to come.
+1. **Zero-Crash Reliability & Defensive Core**: Strict offline-first caching, atomic local persistence, and resilient exception barriers yielding >99.98% session stability and 90% crash reduction.
+2. **Deterministic High Performance**: 60fps hardware-accelerated rendering, virtualized memory recycling for data-intensive feeds, sub-15ms local processing, and zero layout jank.
+3. **Server-Driven Agility (SDUI)**: Decoupling visual presentation from binary store releases through schema-driven, dynamic component hydration.
+4. **World-Class Human-Centric UI/UX**: Adherence to ergonomic touch targets, WCAG accessibility, authentic RTL typography, and clean, borderless, low-fatigue surfaces.
+5. **Autonomous Delivery Infrastructure**: Automated quality gates, cloud release pipelines, and continuous visual regression verification.
+6. **Mindful Architecture & Peaceful Craftsmanship**: Rejecting hasty temporary patches. Every idea is developed with deliberate calm, deep focus, and rigorous engineering to stand resilient for years to come.
 
 ---
 
 ## Flagship Production Systems
 
+> *In respect of company, client, and organizational confidentiality, projects below highlight product domain and verified impact without disclosing proprietary technical stacks or internal architectures.*
+
 ### 1. [راخص (Rakhys)](https://apps.apple.com/sa/app/rakhys-ksa-electronics-deals/id6587583728)
-- **Role & Domain**: Production Mobile Price Intelligence & E-Commerce Platform ([App Store](https://apps.apple.com/sa/app/rakhys-ksa-electronics-deals/id6587583728) • [Google Play](https://play.google.com/store/apps/details?id=com.nexumind.arkhass))
-- **Key Architecture**: React Native / Expo, Server-Driven UI (SDUI) Dynamic Component Engine, TanStack Query & Zustand, Biometric Passkeys (FIDO2/WebAuthn), BetterAuth, AppsFlyer Attribution & Deep Linking, Shopify FlashList, EAS Build & Submit
-- **Verified Scale & Impact**: Scaled from 5K to **100,000+ downloads** across Google Play and iOS; cut crash rates by **90%** and achieved **60fps** fluid list scrolling across massive multi-store product catalogs with real-time deal agility.
+- **Domain**: Mobile Price Intelligence & E-Commerce Platform ([App Store](https://apps.apple.com/sa/app/rakhys-ksa-electronics-deals/id6587583728) • [Google Play](https://play.google.com/store/apps/details?id=com.nexumind.arkhass))
+- **Scale & Impact**: Scaled from 5K to **100,000+ downloads** across iOS and Android; reduced crash rates by **90%** and delivered high-frame-rate, responsive browsing with real-time promotional agility.
 
 ### 2. [Kiddy Zone Town (كيدي زون)](https://play.google.com/store/apps/details?id=com.sayasky.kiddyzonetown&hl=ar)
-- **Role & Domain**: Flagship 5-Language Educational Game Platform (Published on Google Play)
-- **Key Architecture**: Flutter, Provider State Architecture, Flame Game Engine, Procedural Vector Typography, SoLoud Audio Engine, Fastlane & GitHub Actions CI/CD
-- **Verified Scale & Impact**: 18 interactive mini-games across 5 languages (`AR`, `EN`, `ES`, `FR`, `PT`), mathematical spline tracing curves, zero audio desync, 100% automated test verification, and automated cloud release delivery.
+- **Domain**: Flagship 5-Language Educational Game Platform — *SayaSky Studio* ([Google Play](https://play.google.com/store/apps/details?id=com.sayasky.kiddyzonetown&hl=ar))
+- **Scale & Impact**: 18 interactive mini-games across 5 languages (`AR`, `EN`, `ES`, `FR`, `PT`), precision interactive learning paths, zero audio desync, and automated release quality gates.
 
 ### 3. TAWLIFA Ecosystem (منظومة توليفة)
-- **Role & Domain**: Full-Stack Artisanal Culinary Intelligence & Discovery Platform
-- **Key Architecture**: React Native / Expo 57 Client, React 19, Zustand 5, Express TypeScript REST API (`tawlifa-backend`), Prisma 6, PostgreSQL, EAS Cloud CI/CD
-- **Verified Impact**: End-to-end formulation discovery with offline persistence, dynamic batch scaling, and automated store compliance.
+- **Domain**: Artisanal Culinary Intelligence & Discovery Platform
+- **Impact**: End-to-end recipe and formulation discovery featuring offline continuity, dynamic batch scaling, and full app-store compliance.
 
 ### 4. حسابي (Hisabi)
-- **Role & Domain**: Bilingual Edge-AI Fintech & Receipt Intelligence
-- **Key Architecture**: React Native, On-Device OCR Viewfinder, Encrypted Local Storage
-- **Verified Impact**: Sub-15ms on-device document intelligence and automated calculations with 100% offline privacy and zero cloud egress.
+- **Domain**: Bilingual Financial & Receipt Intelligence Platform
+- **Impact**: High-speed offline receipt digitization and automated financial calculations engineered for 100% user privacy with zero external cloud egress.
 
 ### 5. PulseGuard 2.0
-- **Role & Domain**: Real-Time Host Telemetry & Infrastructure Monitoring
-- **Key Architecture**: Lightweight System Daemon, Cryptographic HMAC-SHA256 Auth, SQLite Ring Buffer
-- **Verified Impact**: Ultra-lightweight host telemetry (<0.2% CPU overhead) delivering instant resource monitoring and push alerts.
+- **Domain**: Real-Time Host Telemetry & Infrastructure Health Monitoring
+- **Impact**: Ultra-lightweight host monitoring (`<0.2%` CPU overhead) delivering instant system diagnostics and real-time operational alerts.
 
-### 6. Autonomous QA & Cloud Infrastructure
-- **Role & Domain**: Autonomous Test Daemons & Containerized Visual QA Fleet
-- **Key Architecture**: Headless Cloud Android Emulators, Multi-Agent Architecture, Linux VPS Daemons
-- **Verified Impact**: Automated regression triage, continuous visual audits across platforms, and autonomous store deployments.
+### 6. Autonomous QA & Release Operations
+- **Domain**: Automated Visual Quality Assurance & Delivery Fleet
+- **Impact**: Automated regression triage, continuous cross-platform visual auditing, and reliable store deployment governance.
 
 ---
 
@@ -131,6 +128,12 @@ I engineer high-performance, commercially agile mobile applications and digital 
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
+### Backend & Data Systems
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
 ### State, Data & Architecture
 ![Server-Driven UI](https://img.shields.io/badge/Server--Driven_UI-6C5CE7?style=for-the-badge&logo=databricks&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white)
@@ -139,8 +142,8 @@ I engineer high-performance, commercially agile mobile applications and digital 
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### Security & Identity
-![Passkeys](https://img.shields.io/badge/Biometric_Passkeys-00C853?style=for-the-badge&logo=fido&logoColor=white)
-![FIDO2 WebAuthn](https://img.shields.io/badge/FIDO2_WebAuthn-2979FF?style=for-the-badge&logo=auth0&logoColor=white)
+![Passkeys](https://img.shields.io/badge/Biometric_Passkeys-00C853?style=for-the-badge&logo=fidoalliance&logoColor=white)
+![FIDO2 WebAuthn](https://img.shields.io/badge/FIDO2_WebAuthn-2979FF?style=for-the-badge&logo=webauthn&logoColor=white)
 ![BetterAuth](https://img.shields.io/badge/BetterAuth-1E293B?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Social Login](https://img.shields.io/badge/Google_%26_Apple_Auth-000000?style=for-the-badge&logo=apple&logoColor=white)
 
@@ -168,7 +171,6 @@ I engineer high-performance, commercially agile mobile applications and digital 
 - **Official Google Play Studio**: [SayaSky Studio](https://play.google.com/store/apps/details?id=com.sayasky.kiddyzonetown&hl=ar)
 - **Telegram Direct**: [@sharafaldain](https://t.me/sharafaldain)
 - **Ecosystem Repositories**: [40+ Active Repositories](https://github.com/Brosfeer?tab=repositories)
-- **Location**: Dev Server & Cloud Systems
 
 ---
 
